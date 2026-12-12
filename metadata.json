@@ -1,0 +1,6 @@
+{
+  "name": "Nooki Party Arcade",
+  "description": "A cozy 2-8 player party game arcade to find out how well your friends really know each other.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
